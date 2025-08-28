@@ -1,0 +1,10 @@
+streamlit
+chromadb
+langchain
+sentence-transformers
+PyMuPDF
+ollama
+langchain-community
+langchain-text-splitters
+streamlit-extras
+pyinstaller
